@@ -1,0 +1,19 @@
+{
+  "name": "punto3-jerarquia",
+  "version": "1.0.0",
+  "description": "Prueba técnica - Punto 3: Clases, Herencia y Recursividad",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/demo.ts",
+    "build": "tsc",
+    "start": "node dist/demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
